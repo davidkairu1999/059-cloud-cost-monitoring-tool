@@ -1,0 +1,9 @@
+id,date,service,region,currency,amount,tags
+bill-001,2026-10-31,compute,lab-east-1,USD,10.00,"{""team"":""platform"",""env"":""dev""}"
+bill-002,2026-11-01,compute,lab-east-1,USD,12.34,"{""team"":""platform"",""env"":""dev""}"
+bill-003,2026-11-02,storage,lab-west-1,USD,3.21,"{""team"":""research"",""env"":""dev""}"
+bill-004,2026-11-15,compute,lab-east-1,USD,27.66,"{""team"":""platform"",""env"":""dev""}"
+bill-005,2026-11-16,functions,lab-west-1,USD,5.00,"{""team"":""research"",""env"":""dev""}"
+bill-006,2026-11-30,storage,lab-east-1,USD,6.79,"{""team"":""platform"",""env"":""dev""}"
+bill-007,2026-12-01,compute,lab-east-1,USD,8.50,"{""team"":""platform"",""env"":""dev""}"
+bill-008,2026-12-03,functions,lab-west-1,USD,1.50,"{""team"":""research"",""env"":""dev""}"

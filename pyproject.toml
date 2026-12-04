@@ -1,0 +1,33 @@
+[project]
+name = "project100-synthetic-costs"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+description = "Offline synthetic billing reports with exact integer-cent arithmetic"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+synthetic-costs = "costs.__main__:main"
+
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["costs*"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--basetemp=.scratch/pytest"
+
+[tool.coverage.run]
+source = ["costs"]
+branch = true

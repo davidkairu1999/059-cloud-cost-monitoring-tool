@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "project": "059",
+  "verified_at": "2026-12-03T23:29:51.254552+00:00",
+  "environment": {
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "python": "3.12.2"
+  },
+  "tests": {
+    "passed": 67,
+    "failed": 0,
+    "skipped": 0,
+    "coverage": {
+      "covered_lines": 208,
+      "num_statements": 210,
+      "percent_covered": 98.32214765100672,
+      "percent_covered_display": "98",
+      "missing_lines": 2,
+      "excluded_lines": 0,
+      "percent_statements_covered": 99.04761904761905,
+      "percent_statements_covered_display": "99",
+      "num_branches": 88,
+      "num_partial_branches": 3,
+      "covered_branches": 85,
+      "missing_branches": 3,
+      "percent_branches_covered": 96.5909090909091,
+      "percent_branches_covered_display": "97"
+    }
+  },
+  "quality": {
+    "hash_locked_install": "PASS",
+    "ruff_lint": "PASS",
+    "ruff_format": "PASS",
+    "pip_check": "PASS",
+    "build_sdist_and_wheel": "PASS"
+  },
+  "tooling_audit": {
+    "dependency_count": 39,
+    "known_vulnerabilities": 0,
+    "scope": "requirements-dev.txt; point-in-time advisory database lookup"
+  },
+  "runtime_dependencies": 0,
+  "installed_wheel": {
+    "schema": 1,
+    "status": "PASS",
+    "python": "3.12.2",
+    "wheel": "project100_synthetic_costs-1.0.0-py3-none-any.whl",
+    "wheel_sha256": "1bf54841847d3c60aec75021ab790969a37190c5fca6d03fb998cbebf22b874d",
+    "cases": [
+      {
+        "name": "terminal-monthly-budgets",
+        "exit_code": 0
+      },
+      {
+        "name": "json-inclusive-cutoff-projection",
+        "exit_code": 0
+      },
+      {
+        "name": "terminal-projection",
+        "exit_code": 0
+      },
+      {
+        "name": "combined-filters",
+        "exit_code": 0
+      },
+      {
+        "name": "no-record-projection",
+        "exit_code": 0
+      },
+      {
+        "name": "invalid-date",
+        "exit_code": 2
+      },
+      {
+        "name": "duplicate-before-excluding-filter",
+        "exit_code": 2
+      },
+      {
+        "name": "no-budget-status",
+        "exit_code": 0
+      },
+      {
+        "name": "below-budget",
+        "exit_code": 0
+      }
+    ],
+    "fixture_sha256": {
+      "billing.csv": "67248fcadac95269075129496b896ca0b4b1c8b13f09c338615a3e8ea8abf3fa",
+      "budgets.json": "9ccfd5b3e06971e79f2cf0e54aebd2db2a5d377e2640a7f4ee01afda8e02e8d2"
+    },
+    "sources_unchanged": true,
+    "temporary_environment_removed": true,
+    "imported_from_installed_environment": true
+  },
+  "not_applicable": [
+    "containers",
+    "image scans",
+    "infrastructure",
+    "cloud deployments"
+  ],
+  "learning": {
+    "documentation_review": false,
+    "code_walkthrough": false,
+    "independent_change": false
+  },
+  "reserved_challenge": "previous-period comparison with service variance; UNIMPLEMENTED",
+  "evidence_scope": "Actual native Darwin arm64 Python 3.12.2 verification; release acceptance is a separate exact-commit CI gate.",
+  "release_gate": {
+    "repository": "https://github.com/davidkairu1999/059-cloud-cost-monitoring-tool",
+    "required_workflow": ".github/workflows/ci.yml",
+    "policy": "Accept only the exact published commit with a matching successful workflow and reviewed artifact evidence. Record immutable SHA, run URL and Linux results in the external batch release checkpoint."
+  },
+  "source_sha256": {
+    "costs/__init__.py": "8af4efb9c231323de298392d753dbdf412f41f6dabef2ffbfa69bc790406267d",
+    "costs/__main__.py": "f37d47742e089266717f65736d24521cf5706085223709ae1316ca88418d8386",
+    "costs/core.py": "d33758fb20224fa5324d74348a06df76bde2281b737bffa4cae7307d91d6f675",
+    "scripts/verify_wheel.py": "1c728ab388505860c7e795c01d9928a2c3e980712318138703d7452a51951ce5"
+  },
+  "installed_wheel_matches_current_application_source": true
+}

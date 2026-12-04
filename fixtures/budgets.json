@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "monthly_budget": "50.00",
+  "service_budgets": {
+    "compute": "35.00",
+    "storage": "10.00",
+    "functions": "10.00"
+  }
+}

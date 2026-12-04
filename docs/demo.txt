@@ -1,0 +1,58 @@
+Project 059 — actual installed-wheel terminal demonstration
+Runtime: Darwin arm64, Python 3.12.2; isolated installed wheel.
+
+Synthetic fixtures only; no cloud APIs or actual price data.
+
+$ synthetic-costs fixtures/billing.csv --budgets fixtures/budgets.json
+SYNTHETIC CLOUD COSTS — offline fixture report
+Currency: USD; no actual cloud prices
+Records: 8/8
+Recorded total: USD 75.00
+
+2026-10 recorded: USD 10.00 (1 records)
+  compute              USD        10.00
+
+2026-11 recorded: USD 55.00 (5 records)
+  compute              USD        40.00
+  functions            USD         5.00
+  storage              USD        10.00
+
+2026-12 recorded: USD 10.00 (2 records)
+  compute              USD         8.50
+  functions            USD         1.50
+
+LOCAL BUDGET ALERTS (selected records only)
+  2026-11 overall: over_budget USD 55.00 / 50.00
+  2026-11 compute: over_budget USD 40.00 / 35.00
+  2026-11 storage: at_budget USD 10.00 / 10.00
+
+Source SHA-256: 67248fcadac95269075129496b896ca0b4b1c8b13f09c338615a3e8ea8abf3fa
+
+
+$ synthetic-costs fixtures/billing.csv --start 2026-11-01 --as-of 2026-11-15
+SYNTHETIC CLOUD COSTS — offline fixture report
+Currency: USD; no actual cloud prices
+Records: 3/8
+Recorded total: USD 43.21
+
+2026-11 recorded: USD 43.21 (3 records)
+  compute              USD        40.00
+  storage              USD         3.21
+
+LOCAL BUDGET ALERTS (selected records only)
+  Not evaluated: no budgets supplied.
+
+ESTIMATE, NOT RECORDED: 2026-11 as of 2026-11-15
+  USD 86.42
+  Complete selected records through as_of; absent days count as zero; linear daily rate; cent rounding half up.
+
+Source SHA-256: 67248fcadac95269075129496b896ca0b4b1c8b13f09c338615a3e8ea8abf3fa
+
+
+$ synthetic-costs fixtures/billing.csv --start 2026-02-29
+Error: date is not a calendar date
+Exit status: 2
+
+Installed CLI checks: 9 passed
+Billing and budget fixture bytes and modification times unchanged.
+Temporary wheel environment removed.
